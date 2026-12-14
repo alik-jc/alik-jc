@@ -10,12 +10,6 @@ Desarrollo servicios y herramientas para obtener, transformar y presentar datos.
 - Extracción de datos de sitios web con Puppeteer.
 - Interfaces web con React y TypeScript.
 
-## Proyectos destacados
-
-- [Scraping-to-json-template](https://github.com/alik-jc/Scraping-to-json-template): plantilla de API REST con Express, TypeScript y Puppeteer para extraer y entregar datos estructurados.
-- [LMDLS-live-votos](https://github.com/alik-jc/LMDLS-live-votos): dashboard web de votaciones con rankings y actualización periódica. El proyecto quedó archivado al finalizar el evento.
-- [easylistspanish](https://github.com/alik-jc/easylistspanish): proyecto de filtros de contenido en español.
-
 ## Tecnologías
 
 TypeScript · JavaScript · Node.js · Express · Puppeteer · React · Vite
